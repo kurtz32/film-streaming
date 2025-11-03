@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <sitemap>
+    <loc>https://filmex.to/sitemap_main.xml</loc>
+    <lastmod>2025-11-03T03:00:02.672Z</lastmod>
+  </sitemap>
+  <sitemap>
+    <loc>https://filmex.to/sitemap-movies-1.xml</loc>
+    <lastmod>2025-11-03T03:00:02.672Z</lastmod>
+  </sitemap>
+  <sitemap>
+    <loc>https://filmex.to/sitemap-tvshows-1.xml</loc>
+    <lastmod>2025-11-03T03:00:02.672Z</lastmod>
+  </sitemap>
+</sitemapindex>

@@ -1,0 +1,68 @@
+User-agent: *
+Allow: /
+
+# Allow important pages for SEO
+Allow: /movie*
+Allow: /tv*
+Allow: /trending*
+Allow: /search*
+Allow: /4k-contents*
+Allow: /live-tv*
+Allow: /app*
+
+# Block sensitive or duplicate paths
+Disallow: /admin
+Disallow: /api
+Disallow: /login
+Disallow: /signup
+Disallow: /profile
+Disallow: /watch-history
+Disallow: /favorites
+Disallow: /watchlist
+Disallow: /private
+Disallow: /temp
+Disallow: /cache
+
+# Block bad bots
+User-agent: AhrefsBot
+Disallow: /
+
+User-agent: SemrushBot
+Disallow: /
+
+User-agent: MJ12bot
+Disallow: /
+
+User-agent: DotBot
+Disallow: /
+
+# Allow good search engine bots
+User-agent: Googlebot
+Allow: /
+Crawl-delay: 0
+
+User-agent: Bingbot
+Allow: /
+Crawl-delay: 1
+
+User-agent: Slurp
+Allow: /
+Crawl-delay: 1
+
+User-agent: DuckDuckBot
+Allow: /
+Crawl-delay: 1
+
+# Sitemap locations - Filmex Brand Recognition
+Sitemap: https://filmex.to/sitemap.xml
+Sitemap: https://filmex.to/sitemap_main.xml
+Sitemap: https://filmex.to/sitemap-movies-1.xml
+Sitemap: https://filmex.to/sitemap-tvshows-1.xml
+Sitemap: https://filmex.to/sitemap-brand.xml
+
+# Cache directive - Filmex Optimization
+# Host: filmex.to
+# Geographic scope: Global/Worldwide - Filmex International
+# Brand: Filmex - Free Movie & TV Streaming Platform
+# Major Site Update: 2025-10-14 - Complete SEO Overhaul
+# Previous content deprecated - New Filmex streaming platform active
